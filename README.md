@@ -1,5 +1,5 @@
 <!-- Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:FF6B00,50:FF8C1A,100:0D1117&height=220&section=header&text=Tushar%20Shrivas&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=%E5%BF%8D%20%7C%20The%20Code%20Ninja%20of%20AI%20Agents&descAlignY=60&descSize=18" alt="banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,50:FF8C1A,100:0D1117&height=200&section=header&text=Tushar%20Shrivas&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=%E5%BF%8D%20%7C%20The%20Code%20Ninja%20of%20AI%20Agents&descAlignY=58&descSize=18" alt="banner" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6B00&center=true&vCenter=true&width=700&lines=Dattebayo!+I'm+Tushar+%F0%9F%8D%A5;Final-year+CSE+Shinobi+%7C+AI+Agent+Builder;Dream:+Become+the+Hokage+of+Software+Engineering;Training+in+Python+%7C+React+%7C+MCP+%7C+Voice+Agents" alt="typing" />
@@ -10,10 +10,6 @@
   <a href="mailto:tusharshrivas7999@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF6B00" /></a>
   <img src="https://komarev.com/ghpvc/?username=Tsrinivas123&label=Visitors%20to%20the%20Village&color=FF6B00&style=for-the-badge" />
 </p>
-
-<!-- Optional: add your own favourite anime banner/GIF here
-<p align="center"><img src="YOUR_IMAGE_URL" width="400" /></p>
--->
 
 ---
 
